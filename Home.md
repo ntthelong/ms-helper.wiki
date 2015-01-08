@@ -17,6 +17,7 @@ iii.	Language Resource : {{$$$res}}  giống như Portal đang làm. Riên với
 
 f.	Các control nhập dữ liệu cho Form:
 i.	Textbox:
+
 <input type=”text” class=”k-textbox [lv-require] ” [ng-model={Data model field}] [maxlen={chiều dài dữ liệu} />
 
 ii.	Date picker:
